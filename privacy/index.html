@@ -85,7 +85,7 @@
   <body>
     <main>
       <h1>Privacy Policy</h1>
-      <p class="updated">Last updated: June 10, 2026</p>
+      <p class="updated">Last updated: June 16, 2026</p>
 
       <p>
         This Privacy Policy describes how the HeliHalo mobile app (“App”) handles information. HeliHalo is
@@ -99,19 +99,21 @@
         <li>No analytics or advertising trackers</li>
         <li>Journal data stays on your device unless you export it yourself</li>
         <li>Apple Health integration is optional and controlled by you</li>
+        <li>Face ID or Touch ID app lock is optional</li>
       </ul>
 
       <h2>Information stored on your device</h2>
       <p>The App may store the following locally on your iPhone:</p>
       <ul>
         <li>Journal entries (SQLite database)</li>
-        <li>Imported PDFs, photos, and text files (app sandbox)</li>
-        <li>Notes, parsed lab markers, and app preferences</li>
+        <li>Imported PDFs, photos, scanned documents, and text files (app sandbox)</li>
+        <li>Notes, parsed lab markers, trend history, and app preferences</li>
         <li>Optional Apple Health data you choose to import or export</li>
+        <li>Your app lock preference (Face ID / Touch ID enabled or disabled)</li>
       </ul>
       <p>
-        This data is not transmitted to HeliHalo servers. Processing such as OCR and parsing runs on your
-        device.
+        This data is not transmitted to HeliHalo servers. Processing such as OCR, speech recognition, and
+        parsing runs on your device.
       </p>
 
       <h2>Permissions</h2>
@@ -121,6 +123,15 @@
           <strong>Photo Library</strong> — to import lab images and PDF documents you select
         </li>
         <li>
+          <strong>Camera</strong> — to scan paper lab reports with the built-in document scanner
+        </li>
+        <li>
+          <strong>Microphone</strong> — to record audio when you dictate medical notes for transcription
+        </li>
+        <li>
+          <strong>Speech Recognition</strong> — to convert dictated notes into text on your device
+        </li>
+        <li>
           <strong>Notifications</strong> — local alerts only, for example when a file shared from Mail is
           ready to import or when background re-parsing completes
         </li>
@@ -128,22 +139,40 @@
           <strong>Apple Health</strong> — optional read access to clinical lab results and glucose, and
           optional write access for glucose sync when you enable it
         </li>
+        <li>
+          <strong>Face ID or Touch ID</strong> — optional app lock to protect your journal when the App is in
+          the background; biometric data is handled entirely by iOS and is never sent to us
+        </li>
       </ul>
-      <p>You can deny or revoke these permissions in iOS Settings. The App works without Apple Health.</p>
+      <p>
+        You can deny or revoke these permissions in iOS Settings. The App works without Apple Health,
+        dictation, camera, and app lock.
+      </p>
 
       <h2>On-device processing</h2>
       <p>The App uses on-device technologies to recognize text and extract lab markers, including:</p>
       <ul>
         <li>Apple Vision OCR for photos and scanned PDFs</li>
+        <li>On-device speech recognition for dictated notes</li>
         <li>Rule-based parsing on device</li>
         <li>Apple Intelligence, where available on your device, for optional re-parsing</li>
       </ul>
-      <p>These features do not upload your documents to HeliHalo servers.</p>
+      <p>These features do not upload your documents or audio to HeliHalo servers.</p>
 
-      <h2>Share Extension</h2>
+      <h2>Share Extension, widgets, and shortcuts</h2>
       <p>
         If you share a PDF or image to HeliHalo from another app, the file is saved locally for import into
         your journal. A local notification may alert you when the file is ready.
+      </p>
+      <p>
+        The optional Home Screen widget and Control Center shortcuts open the App directly to scan a document
+        or start dictation. They do not collect or transmit data on their own.
+      </p>
+
+      <h2>App lock</h2>
+      <p>
+        If you enable app lock in Settings, the App uses Face ID or Touch ID (via iOS) to unlock your journal
+        when returning from the background. We do not receive or store your biometric data.
       </p>
 
       <h2>Data export and deletion</h2>
